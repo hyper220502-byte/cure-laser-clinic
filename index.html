@@ -1,0 +1,2638 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Cure Laser Clinic - Advanced laser treatment for varicose veins and anorectal conditions. Expert care with minimal pain and quick recovery. Located in Perumbavoor and Alappuzha, Kerala.">
+    <meta name="keywords"
+        content="laser treatment, varicose veins, piles treatment, EVLA, laser proctology, Kerala, Perumbavoor, Alappuzha">
+    <title>Cure Laser Clinic | Advanced Laser Treatment for Varicose Veins & Piles</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <style>
+        /* ============================================
+           RESET & BASE STYLES
+           ============================================ */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            /* Brand Colors from Logo */
+            --primary-magenta: #E91E63;
+            --primary-pink: #FF4081;
+            --dot-orange: #FF6B35;
+            --dot-yellow: #FFD93D;
+            --dot-green: #6BCF7F;
+            --dot-blue: #4ECDC4;
+            --dot-purple: #9B59B6;
+
+            /* Medical Professional Colors */
+            --medical-teal: #00BCD4;
+            --medical-blue: #0097A7;
+            --navy: #1A237E;
+            --dark-text: #212121;
+            --gray-text: #616161;
+            --light-gray: #BDBDBD;
+            --bg-light: #FAFAFA;
+            --bg-white: #FFFFFF;
+            --success: #4CAF50;
+
+            /* Shadows */
+            --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.06);
+            --shadow-md: 0 4px 20px rgba(0, 0, 0, 0.08);
+            --shadow-lg: 0 10px 40px rgba(0, 0, 0, 0.1);
+
+            /* Spacing */
+            --spacing-xs: 0.5rem;
+            --spacing-sm: 1rem;
+            --spacing-md: 2rem;
+            --spacing-lg: 4rem;
+            --spacing-xl: 6rem;
+
+            /* Typography - Avant Garde */
+            --font-primary: 'Avant Garde', 'ITC Avant Garde Gothic', 'Century Gothic', 'Montserrat', 'Futura', 'Arial', sans-serif;
+            --font-secondary: 'Avant Garde', 'ITC Avant Garde Gothic', 'Century Gothic', 'Montserrat', 'Futura', 'Arial', sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            overflow-x: hidden;
+        }
+
+        body {
+            font-family: var(--font-secondary);
+            color: var(--dark-text);
+            line-height: 1.7;
+            background: var(--bg-white);
+            overflow-x: hidden;
+        }
+
+        /* ============================================
+           TYPOGRAPHY
+           ============================================ */
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6 {
+            font-family: var(--font-primary);
+            font-weight: 600;
+            line-height: 1.3;
+            color: var(--navy);
+        }
+
+        h1 {
+            font-size: clamp(2.5rem, 5vw, 4rem);
+        }
+
+        h2 {
+            font-size: clamp(2rem, 4vw, 3rem);
+        }
+
+        h3 {
+            font-size: clamp(1.5rem, 3vw, 2rem);
+        }
+
+        h4 {
+            font-size: clamp(1.25rem, 2.5vw, 1.75rem);
+        }
+
+        p {
+            font-size: clamp(1rem, 2vw, 1.125rem);
+            color: var(--gray-text);
+            max-width: 70ch;
+        }
+
+        /* ============================================
+           UTILITIES
+           ============================================ */
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 var(--spacing-md);
+        }
+
+        .section {
+            padding: 5rem 0;
+            position: relative;
+        }
+
+        .section-alt {
+            background: var(--bg-light);
+        }
+
+        .text-center {
+            text-align: center;
+        }
+
+        .text-gradient {
+            background: linear-gradient(135deg, var(--primary-magenta), var(--medical-teal));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        /* Waterfall Animation Classes */
+        .waterfall-item {
+            opacity: 0;
+            transform: translateY(50px);
+            transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .waterfall-item.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .waterfall-item:nth-child(1) {
+            transition-delay: 0.1s;
+        }
+
+        .waterfall-item:nth-child(2) {
+            transition-delay: 0.2s;
+        }
+
+        .waterfall-item:nth-child(3) {
+            transition-delay: 0.3s;
+        }
+
+        .waterfall-item:nth-child(4) {
+            transition-delay: 0.4s;
+        }
+
+        .waterfall-item:nth-child(5) {
+            transition-delay: 0.5s;
+        }
+
+        .waterfall-item:nth-child(6) {
+            transition-delay: 0.6s;
+        }
+
+        /* ============================================
+           NAVIGATION
+           ============================================ */
+        .nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            background: var(--bg-white);
+            box-shadow: var(--shadow-sm);
+            z-index: 1000;
+            transition: all 0.3s ease;
+        }
+
+        .nav.scrolled {
+            box-shadow: var(--shadow-md);
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem var(--spacing-md);
+        }
+
+        .logo-container {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .logo-image {
+            height: 65px;
+            width: auto;
+            object-fit: contain;
+        }
+
+        .logo-text {
+            display: flex;
+            flex-direction: column;
+            line-height: 1.2;
+        }
+
+        .logo-cure {
+            font-family: var(--font-primary);
+            font-size: 1.75rem;
+            font-weight: 300;
+            color: var(--primary-magenta);
+            letter-spacing: 0.5px;
+        }
+
+        .logo-clinic {
+            font-family: var(--font-primary);
+            font-size: 0.85rem;
+            font-weight: 500;
+            color: var(--navy);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+            align-items: center;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--dark-text);
+            font-weight: 500;
+            font-size: 0.95rem;
+            transition: color 0.3s ease;
+            position: relative;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary-magenta);
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--primary-magenta);
+            transition: width 0.3s ease;
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .nav-cta {
+            background: linear-gradient(135deg, var(--primary-magenta), var(--medical-teal));
+            color: white !important;
+            padding: 0.75rem 1.5rem;
+            border-radius: 50px;
+            font-weight: 600;
+        }
+
+        .nav-cta::after {
+            display: none;
+        }
+
+        .nav-cta:hover {
+            color: white !important;
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .mobile-menu-toggle {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 0.5rem;
+        }
+
+        .mobile-menu-toggle span {
+            width: 25px;
+            height: 2px;
+            background: var(--navy);
+            transition: all 0.3s ease;
+        }
+
+        /* ============================================
+           HERO SECTION
+           ============================================ */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            background: linear-gradient(135deg, rgba(233, 30, 99, 0.03), rgba(0, 188, 212, 0.03));
+            padding-top: 80px;
+            padding-bottom: 4rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -20%;
+            width: 80%;
+            height: 150%;
+            background: radial-gradient(circle, rgba(233, 30, 99, 0.08) 0%, transparent 70%);
+            animation: heroGlow 10s ease-in-out infinite;
+        }
+
+        @keyframes heroGlow {
+
+            0%,
+            100% {
+                transform: scale(1) translate(0, 0);
+                opacity: 0.5;
+            }
+
+            50% {
+                transform: scale(1.1) translate(-5%, 5%);
+                opacity: 0.3;
+            }
+        }
+
+        .hero-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: var(--spacing-lg);
+            align-items: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-text {
+            animation: fadeInUp 1s ease-out;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .hero-label {
+            display: inline-block;
+            background: linear-gradient(135deg, var(--primary-magenta), var(--medical-teal));
+            color: white;
+            padding: 0.5rem 1.25rem;
+            border-radius: 50px;
+            font-size: 0.875rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 1.5rem;
+        }
+
+        .hero-title {
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            line-height: 1.2;
+            margin-bottom: 1.5rem;
+            color: var(--navy);
+        }
+
+        .hero-subtitle {
+            font-size: clamp(1.25rem, 2.5vw, 1.75rem);
+            font-weight: 300;
+            color: var(--gray-text);
+            margin-bottom: 2rem;
+            line-height: 1.6;
+        }
+
+        .hero-description {
+            font-size: 1.125rem;
+            color: var(--gray-text);
+            margin-bottom: 3rem;
+            line-height: 1.8;
+        }
+
+        .hero-cta {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 1rem 2rem;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 1rem;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+            font-family: var(--font-primary);
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--primary-magenta), var(--medical-teal));
+            color: white;
+            box-shadow: var(--shadow-md);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .btn-secondary {
+            background: white;
+            color: var(--navy);
+            border: 2px solid var(--navy);
+        }
+
+        .btn-secondary:hover {
+            background: var(--navy);
+            color: white;
+        }
+
+        .btn-call {
+            background: var(--success);
+            color: white;
+            box-shadow: var(--shadow-md);
+        }
+
+        .btn-call:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-lg);
+            background: #45a049;
+        }
+
+        .hero-image {
+            position: relative;
+            animation: fadeInRight 1s ease-out 0.3s both;
+        }
+
+        @keyframes fadeInRight {
+            from {
+                opacity: 0;
+                transform: translateX(30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        .hero-image-placeholder {
+            background: linear-gradient(135deg, rgba(233, 30, 99, 0.1), rgba(0, 188, 212, 0.1));
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: var(--shadow-lg);
+        }
+
+        .hero-image-placeholder img {
+            width: 100%;
+            height: auto;
+            display: block;
+            object-fit: cover;
+        }
+
+        /* ============================================
+           KEY BENEFITS BAR
+           ============================================ */
+        .benefits-bar {
+            background: linear-gradient(135deg, var(--navy), var(--medical-blue));
+            color: white;
+            padding: var(--spacing-md) 0;
+            position: relative;
+            z-index: 2;
+        }
+
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .benefit-item {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .benefit-icon {
+            width: 50px;
+            height: 50px;
+            background: rgba(255, 255, 255, 0.15);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            flex-shrink: 0;
+        }
+
+        .benefit-text h4 {
+            color: white;
+            font-size: 1.125rem;
+            margin-bottom: 0.25rem;
+        }
+
+        .benefit-text p {
+            font-size: 0.875rem;
+            color: rgba(255, 255, 255, 0.8);
+            margin: 0;
+        }
+
+        /* ============================================
+           SECTION HEADERS
+           ============================================ */
+        .section-header {
+            text-align: center;
+            margin-bottom: var(--spacing-lg);
+        }
+
+        .section-label {
+            display: inline-block;
+            color: var(--primary-magenta);
+            font-weight: 600;
+            font-size: 0.875rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 0.5rem;
+        }
+
+        .section-title {
+            margin-bottom: 1rem;
+        }
+
+        .section-description {
+            margin: 0 auto;
+            color: var(--gray-text);
+        }
+
+        /* ============================================
+           ABOUT / WHY CHOOSE US
+           ============================================ */
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: var(--spacing-lg);
+            align-items: center;
+        }
+
+        .about-content h3 {
+            margin-bottom: 1.5rem;
+            color: var(--navy);
+        }
+
+        .about-content p {
+            margin-bottom: 2rem;
+        }
+
+        .features-list {
+            list-style: none;
+            display: grid;
+            gap: 1.25rem;
+        }
+
+        .feature-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+            padding: 1.5rem;
+            background: white;
+            border-radius: 12px;
+            box-shadow: var(--shadow-sm);
+            transition: all 0.3s ease;
+        }
+
+        .feature-item:hover {
+            transform: translateX(10px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .feature-icon {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, var(--primary-magenta), var(--medical-teal));
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.5rem;
+            flex-shrink: 0;
+        }
+
+        .feature-text h4 {
+            font-size: 1.125rem;
+            margin-bottom: 0.5rem;
+            color: var(--navy);
+        }
+
+        .feature-text p {
+            font-size: 0.95rem;
+            color: var(--gray-text);
+            margin: 0;
+        }
+
+        /* ============================================
+           SERVICES SECTION
+           ============================================ */
+        .services-categories {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: var(--spacing-lg);
+            margin-bottom: var(--spacing-lg);
+        }
+
+        .service-category {
+            background: white;
+            border-radius: 20px;
+            padding: 3rem;
+            box-shadow: var(--shadow-md);
+            transition: all 0.3s ease;
+        }
+
+        .service-category:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .service-category-header {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .service-category-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, var(--primary-magenta), var(--medical-teal));
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 2.5rem;
+            margin: 0 auto 1.5rem;
+        }
+
+        .service-category h3 {
+            margin-bottom: 0.5rem;
+        }
+
+        .service-category-desc {
+            text-align: center;
+            color: var(--gray-text);
+            margin-bottom: 2rem;
+        }
+
+        .service-list {
+            list-style: none;
+            display: grid;
+            gap: 1.5rem;
+        }
+
+        .service-item {
+            background: var(--bg-light);
+            padding: 1.5rem;
+            border-radius: 12px;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .service-item:hover {
+            background: white;
+            box-shadow: var(--shadow-sm);
+            transform: translateX(5px);
+        }
+
+        .service-item h4 {
+            font-size: 1.125rem;
+            margin-bottom: 0.75rem;
+            color: var(--navy);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .service-item h4::before {
+            content: '▸';
+            color: var(--primary-magenta);
+        }
+
+        .service-item p {
+            font-size: 0.95rem;
+            color: var(--gray-text);
+            margin-bottom: 1rem;
+        }
+
+        .video-placeholder {
+            background: linear-gradient(135deg, rgba(233, 30, 99, 0.1), rgba(0, 188, 212, 0.1));
+            padding: 1rem;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            font-size: 0.875rem;
+            color: var(--navy);
+            transition: all 0.3s ease;
+        }
+
+        .video-placeholder:hover {
+            background: linear-gradient(135deg, rgba(233, 30, 99, 0.15), rgba(0, 188, 212, 0.15));
+        }
+
+        .video-placeholder::before {
+            content: '▶';
+            color: var(--primary-magenta);
+            font-size: 1.25rem;
+        }
+
+        /* ============================================
+           SERVICES SECTION - COMPACT & MODERN
+           ============================================ */
+        .services-compact {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .service-category-modern {
+            background: white;
+            border-radius: 24px;
+            padding: 2.5rem;
+            box-shadow: var(--shadow-md);
+            transition: all 0.3s ease;
+        }
+
+        .service-category-modern:hover {
+            box-shadow: var(--shadow-lg);
+            transform: translateY(-5px);
+        }
+
+        .service-icon-modern {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, var(--primary-magenta), var(--medical-teal));
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.5rem;
+            margin: 0 auto 1.5rem;
+            box-shadow: 0 8px 20px rgba(233, 30, 99, 0.2);
+        }
+
+        .service-category-modern h3 {
+            text-align: center;
+            margin-bottom: 0.75rem;
+            font-size: 1.75rem;
+        }
+
+        .service-category-desc-modern {
+            text-align: center;
+            color: var(--gray-text);
+            margin-bottom: 2rem;
+            font-size: 1rem;
+        }
+
+        .service-item-compact {
+            padding: 1.25rem 0;
+            border-left: 3px solid transparent;
+            padding-left: 1rem;
+            transition: all 0.3s ease;
+            margin-bottom: 0.5rem;
+        }
+
+        .service-item-compact:hover {
+            border-left-color: var(--primary-magenta);
+            background: rgba(233, 30, 99, 0.02);
+            padding-left: 1.5rem;
+        }
+
+        .service-item-compact h4 {
+            color: var(--navy);
+            font-size: 1.125rem;
+            margin-bottom: 0.5rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-weight: 600;
+        }
+
+        .service-item-compact h4::before {
+            content: '▸';
+            color: var(--primary-magenta);
+            font-size: 1.25rem;
+            flex-shrink: 0;
+        }
+
+        .service-item-compact p {
+            font-size: 0.95rem;
+            color: var(--gray-text);
+            margin-bottom: 0.75rem;
+            line-height: 1.6;
+        }
+
+        .video-btn-modern {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.75rem 1.25rem;
+            background: linear-gradient(135deg, rgba(233, 30, 99, 0.08), rgba(0, 188, 212, 0.08));
+            border: 1px solid rgba(233, 30, 99, 0.2);
+            border-radius: 12px;
+            color: var(--navy);
+            font-size: 0.875rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+        }
+
+        .video-btn-modern:hover {
+            background: linear-gradient(135deg, rgba(233, 30, 99, 0.12), rgba(0, 188, 212, 0.12));
+            border-color: rgba(233, 30, 99, 0.4);
+            transform: translateX(5px);
+        }
+
+        .video-btn-modern::before {
+            content: '▶';
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 24px;
+            height: 24px;
+            background: linear-gradient(135deg, var(--primary-magenta), var(--medical-teal));
+            color: white;
+            border-radius: 50%;
+            font-size: 0.7rem;
+            flex-shrink: 0;
+        }
+
+        /* ============================================
+           DOCTORS SECTION
+           ============================================ */
+        .doctors-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 3rem;
+        }
+
+        .doctor-card {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+            transition: all 0.3s ease;
+        }
+
+        .doctor-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .doctor-image {
+            background: linear-gradient(135deg, rgba(233, 30, 99, 0.1), rgba(0, 188, 212, 0.1));
+            height: 400px;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 5rem;
+            color: var(--primary-magenta);
+        }
+
+        .doctor-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center;
+            transition: transform 0.5s ease;
+        }
+
+        .doctor-card:hover .doctor-img {
+            transform: scale(1.05);
+        }
+
+        .doctor-info {
+            padding: 2rem;
+        }
+
+        .doctor-info h3 {
+            margin-bottom: 0.5rem;
+            font-size: 1.75rem;
+        }
+
+        .doctor-qualifications {
+            color: var(--primary-magenta);
+            font-weight: 600;
+            font-size: 0.95rem;
+            margin-bottom: 1rem;
+        }
+
+        .doctor-specialty {
+            color: var(--gray-text);
+            font-size: 0.95rem;
+            margin-bottom: 1.5rem;
+            line-height: 1.6;
+        }
+
+        .doctor-experience {
+            background: var(--bg-light);
+            padding: 1rem;
+            border-radius: 8px;
+            font-weight: 600;
+            color: var(--navy);
+            text-align: center;
+        }
+
+        /* ============================================
+           TESTIMONIALS
+           ============================================ */
+        .testimonial-slider {
+            position: relative;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 2rem 0;
+        }
+
+        .testimonial-card {
+            background: white;
+            padding: 3rem;
+            border-radius: 20px;
+            box-shadow: var(--shadow-lg);
+            text-align: center;
+            position: relative;
+        }
+
+        .testimonial-quote {
+            font-size: 3rem;
+            color: var(--primary-magenta);
+            opacity: 0.2;
+            line-height: 1;
+            margin-bottom: 1rem;
+        }
+
+        .testimonial-text {
+            font-size: 1.25rem;
+            line-height: 1.8;
+            color: var(--dark-text);
+            margin-bottom: 2rem;
+            font-style: italic;
+        }
+
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 1rem;
+            margin-top: 2rem;
+            padding-top: 2rem;
+            border-top: 1px solid var(--bg-light);
+        }
+
+        .testimonial-avatar {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, var(--primary-magenta), var(--medical-teal));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.5rem;
+            font-weight: 600;
+        }
+
+        .testimonial-author-info h4 {
+            font-size: 1.125rem;
+            margin-bottom: 0.25rem;
+        }
+
+        .testimonial-author-info p {
+            font-size: 0.875rem;
+            color: var(--gray-text);
+            margin: 0;
+        }
+
+        /* ============================================
+           LOCATIONS SECTION - WITH DISTRICT SELECTOR
+           ============================================ */
+        .district-selector {
+            max-width: 600px;
+            margin: 0 auto 3rem;
+            position: relative;
+        }
+
+        .district-select {
+            width: 100%;
+            padding: 1.25rem 1.5rem;
+            padding-right: 3.5rem;
+            border: 2px solid #E0E0E0;
+            border-radius: 50px;
+            font-size: 1.125rem;
+            font-weight: 600;
+            color: var(--navy);
+            background: white;
+            appearance: none;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: var(--shadow-sm);
+            font-family: var(--font-primary);
+        }
+
+        .district-select:hover {
+            border-color: var(--primary-magenta);
+            box-shadow: 0 6px 20px rgba(233, 30, 99, 0.15);
+        }
+
+        .district-select:focus {
+            outline: none;
+            border-color: var(--primary-magenta);
+            box-shadow: 0 0 0 4px rgba(233, 30, 99, 0.1);
+        }
+
+        .selector-icon {
+            position: absolute;
+            right: 1.5rem;
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--primary-magenta);
+            font-size: 1.5rem;
+            pointer-events: none;
+        }
+
+        .location-cards-container {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .location-card-modern {
+            background: white;
+            border-radius: 24px;
+            overflow: hidden;
+            box-shadow: var(--shadow-lg);
+            margin-bottom: 2rem;
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+            display: none;
+        }
+
+        .location-card-modern.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .location-header-gradient {
+            background: linear-gradient(135deg, #E91E63 0%, #9C27B0 50%, #00BCD4 100%);
+            padding: 2.5rem 2rem;
+            text-align: center;
+            color: white;
+        }
+
+        .location-header-gradient h3 {
+            color: white;
+            font-size: 1.75rem;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+        }
+
+        .location-header-gradient p {
+            color: rgba(255, 255, 255, 0.95);
+            font-size: 1.125rem;
+            margin: 0;
+        }
+
+        .location-details {
+            padding: 2rem;
+        }
+
+        .location-info-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+            padding: 1.25rem 0;
+            border-bottom: 1px solid #F5F5F5;
+        }
+
+        .location-info-item:last-child {
+            border-bottom: none;
+        }
+
+        .location-icon-modern {
+            width: 40px;
+            height: 40px;
+            background: linear-gradient(135deg, rgba(233, 30, 99, 0.1), rgba(0, 188, 212, 0.1));
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.25rem;
+            flex-shrink: 0;
+        }
+
+        .location-info-text strong {
+            display: block;
+            color: var(--navy);
+            font-size: 1rem;
+            margin-bottom: 0.25rem;
+            font-weight: 600;
+        }
+
+        .location-info-text p {
+            margin: 0;
+            color: var(--gray-text);
+            font-size: 0.95rem;
+        }
+
+        .location-info-text a {
+            color: var(--primary-magenta);
+            text-decoration: none;
+            font-size: 1.125rem;
+            font-weight: 600;
+            transition: color 0.3s ease;
+        }
+
+        .location-info-text a:hover {
+            color: #C2185B;
+        }
+
+        .location-actions-modern {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            padding: 0 2rem 2rem;
+        }
+
+        .btn-call-gradient {
+            padding: 1.25rem;
+            background: linear-gradient(135deg, var(--primary-magenta), var(--medical-teal));
+            color: white;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.125rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(233, 30, 99, 0.3);
+            font-family: var(--font-primary);
+            text-decoration: none;
+            text-align: center;
+            display: block;
+        }
+
+        .btn-call-gradient:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(233, 30, 99, 0.4);
+        }
+
+        .btn-appointment-outline {
+            padding: 1.25rem;
+            background: white;
+            color: var(--navy);
+            border: 2px solid var(--navy);
+            border-radius: 50px;
+            font-size: 1.125rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-family: var(--font-primary);
+            text-decoration: none;
+            text-align: center;
+            display: block;
+        }
+
+        .btn-appointment-outline:hover {
+            background: var(--navy);
+            color: white;
+        }
+
+        /* ============================================
+           LOCATIONS SECTION
+           ============================================ */
+        .locations-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+            gap: 2rem;
+        }
+
+        .location-card {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+            transition: all 0.3s ease;
+        }
+
+        .location-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .location-header {
+            background: linear-gradient(135deg, var(--primary-magenta), var(--medical-teal));
+            color: white;
+            padding: 2rem;
+            text-align: center;
+        }
+
+        .location-header h3 {
+            color: white;
+            margin-bottom: 0.5rem;
+        }
+
+        .location-header p {
+            color: rgba(255, 255, 255, 0.9);
+            margin: 0;
+        }
+
+        .location-body {
+            padding: 2rem;
+        }
+
+        .location-info {
+            display: flex;
+            flex-direction: column;
+            gap: 1.25rem;
+        }
+
+        .info-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+        }
+
+        .info-icon {
+            width: 40px;
+            height: 40px;
+            background: var(--bg-light);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary-magenta);
+            font-size: 1.25rem;
+            flex-shrink: 0;
+        }
+
+        .info-text p {
+            margin: 0;
+            font-size: 0.95rem;
+        }
+
+        .info-text strong {
+            color: var(--navy);
+            display: block;
+            margin-bottom: 0.25rem;
+        }
+
+        .location-actions {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+
+        /* ============================================
+           CONTACT SECTION
+           ============================================ */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: var(--spacing-lg);
+        }
+
+        .contact-info {
+            background: linear-gradient(135deg, var(--navy), var(--medical-blue));
+            color: white;
+            padding: 3rem;
+            border-radius: 20px;
+        }
+
+        .contact-info h3 {
+            color: white;
+            margin-bottom: 1rem;
+        }
+
+        .contact-info p {
+            color: rgba(255, 255, 255, 0.9);
+            margin-bottom: 2rem;
+        }
+
+        .contact-methods {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .contact-method {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            padding: 1.25rem;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 12px;
+            transition: all 0.3s ease;
+        }
+
+        .contact-method:hover {
+            background: rgba(255, 255, 255, 0.15);
+            transform: translateX(5px);
+        }
+
+        .contact-method-icon {
+            width: 50px;
+            height: 50px;
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            flex-shrink: 0;
+        }
+
+        .contact-method-text strong {
+            display: block;
+            margin-bottom: 0.25rem;
+            font-size: 1.125rem;
+        }
+
+        .contact-method-text a {
+            color: white;
+            text-decoration: none;
+            font-size: 1.25rem;
+            font-weight: 600;
+        }
+
+        .contact-form {
+            background: white;
+            padding: 3rem;
+            border-radius: 20px;
+            box-shadow: var(--shadow-md);
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+            color: var(--navy);
+        }
+
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 1rem;
+            border: 2px solid var(--bg-light);
+            border-radius: 12px;
+            font-family: var(--font-secondary);
+            font-size: 1rem;
+            transition: all 0.3s ease;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus,
+        .form-group select:focus {
+            outline: none;
+            border-color: var(--primary-magenta);
+            box-shadow: 0 0 0 3px rgba(233, 30, 99, 0.1);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        .form-submit {
+            width: 100%;
+            padding: 1.25rem;
+            background: linear-gradient(135deg, var(--primary-magenta), var(--medical-teal));
+            color: white;
+            border: none;
+            border-radius: 12px;
+            font-weight: 600;
+            font-size: 1.125rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .form-submit:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        /* ============================================
+           FOOTER
+           ============================================ */
+        .footer {
+            background: var(--navy);
+            color: white;
+            padding: var(--spacing-lg) 0 var(--spacing-md);
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+
+        .footer-about h3 {
+            color: white;
+            margin-bottom: 1rem;
+        }
+
+        .footer-about p {
+            color: rgba(255, 255, 255, 0.7);
+            margin-bottom: 1.5rem;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1rem;
+        }
+
+        .social-link {
+            width: 45px;
+            height: 45px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .social-link:hover {
+            background: var(--primary-magenta);
+            transform: translateY(-3px);
+        }
+
+        .footer-section h4 {
+            color: white;
+            margin-bottom: 1.5rem;
+            font-size: 1.125rem;
+        }
+
+        .footer-links {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+        }
+
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.7);
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .footer-links a:hover {
+            color: white;
+            padding-left: 5px;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding-top: 2rem;
+            text-align: center;
+            color: rgba(255, 255, 255, 0.7);
+        }
+
+        /* ============================================
+           RESPONSIVE DESIGN
+           ============================================ */
+        @media (max-width: 1024px) {
+            .hero-content {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-image {
+                order: -1;
+                margin-bottom: 2rem;
+                margin-top: 3rem;
+            }
+
+            .hero-image-placeholder {
+                max-height: none;
+                height: auto;
+                background: transparent;
+                box-shadow: none;
+            }
+
+            .hero-image-placeholder img {
+                width: 100%;
+                height: auto;
+                object-fit: contain;
+                border-radius: 20px;
+                box-shadow: var(--shadow-md);
+            }
+
+            .about-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .services-categories {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-content {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+
+            .mobile-menu-toggle {
+                display: flex;
+            }
+
+            .benefits-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .doctors-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .locations-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-content {
+                grid-template-columns: 1fr;
+            }
+
+            .location-actions {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-info,
+            .contact-form {
+                padding: 1.5rem;
+                width: 100%;
+                overflow: hidden;
+            }
+
+            .contact-method {
+                flex-wrap: wrap;
+            }
+
+            .contact-method-text {
+                min-width: 0;
+                width: 100%;
+            }
+
+            .contact-method-text a {
+                word-break: break-all;
+                font-size: 1rem;
+            }
+        }
+
+        /* ============================================
+           LOADING ANIMATION
+           ============================================ */
+        .page-loader {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 9999;
+            transition: opacity 0.5s ease, visibility 0.5s ease;
+        }
+
+        .page-loader.hidden {
+            opacity: 0;
+            visibility: hidden;
+        }
+
+        .loader-dots {
+            display: flex;
+            gap: 0.75rem;
+        }
+
+        .loader-dot {
+            width: 15px;
+            height: 15px;
+            border-radius: 50%;
+            animation: loaderBounce 1.4s ease-in-out infinite;
+        }
+
+        .loader-dot:nth-child(1) {
+            background: var(--primary-magenta);
+            animation-delay: 0s;
+        }
+
+        .loader-dot:nth-child(2) {
+            background: var(--dot-orange);
+            animation-delay: 0.2s;
+        }
+
+        .loader-dot:nth-child(3) {
+            background: var(--medical-teal);
+            animation-delay: 0.4s;
+        }
+
+        @keyframes loaderBounce {
+
+            0%,
+            80%,
+            100% {
+                transform: scale(0);
+            }
+
+            40% {
+                transform: scale(1);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Page Loader -->
+    <div class="page-loader" id="pageLoader">
+        <div class="loader-dots">
+            <div class="loader-dot"></div>
+            <div class="loader-dot"></div>
+            <div class="loader-dot"></div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <div class="nav-container container">
+            <div class="logo-container">
+                <img src="assets/cure_laser_clinic_transparent.png" alt="Cure Laser Clinic Logo" class="logo-image">
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#doctors">Doctors</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#locations">Locations</a></li>
+                <li><a href="#contact" class="nav-cta">Book Consultation</a></li>
+            </ul>
+
+            <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <span class="hero-label">Varicose & Piles Specialist</span>
+                    <h1 class="hero-title">Advanced Laser Care for Varicose Veins & Piles</h1>
+                    <p class="hero-subtitle">Experience Precision. Embrace Recovery.</p>
+                    <p class="hero-description">
+                        At Cure Laser Clinic, we combine cutting-edge laser technology with clinical expertise
+                        to deliver minimally invasive treatments. Our experienced surgeons utilize advanced
+                        procedures including EVLA, Venaseal, and laser proctology to ensure fast recovery,
+                        minimal discomfort, and exceptional outcomes.
+                    </p>
+
+                    <div class="hero-cta">
+                        <a href="#contact" class="btn btn-primary">Schedule Your Consultation</a>
+                        <a href="tel:9567487788" class="btn btn-call">📞 Call: 95674 87788</a>
+                    </div>
+                </div>
+
+                <div class="hero-image">
+                    <div class="hero-image-placeholder">
+                        <img src="assets/clinic-image.png" alt="Cure Laser Clinic Building">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Bar -->
+    <section class="benefits-bar" style="margin-top: 0;">
+        <div class="container">
+            <div class="benefits-grid">
+                <div class="benefit-item waterfall-item">
+                    <div class="benefit-icon">⚡</div>
+                    <div class="benefit-text">
+                        <h4>Same-Day Treatment</h4>
+                        <p>Efficient outpatient procedures with minimal hospital stay</p>
+                    </div>
+                </div>
+                <div class="benefit-item waterfall-item">
+                    <div class="benefit-icon">💝</div>
+                    <div class="benefit-text">
+                        <h4>Pain-Free Recovery</h4>
+                        <p>Advanced laser technology ensures maximum comfort</p>
+                    </div>
+                </div>
+                <div class="benefit-item waterfall-item">
+                    <div class="benefit-icon">🏃</div>
+                    <div class="benefit-text">
+                        <h4>Rapid Return to Life</h4>
+                        <p>Resume daily activities within days, not weeks</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Animated Statistics Section -->
+    <section class="section" id="statistics"
+        style="background: linear-gradient(135deg, var(--navy), var(--medical-blue)); color: white; margin-top: 0; position: relative; z-index: 3;">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label" style="color: var(--dot-yellow);">Our Proven Track Record</span>
+                <h2 class="section-title" style="color: white;">Numbers That Speak Excellence</h2>
+                <p class="section-description" style="color: rgba(255,255,255,0.9);">
+                    Over years of dedicated service, we have established ourselves as Kerala's trusted
+                    laser treatment specialists with exceptional outcomes.
+                </p>
+            </div>
+
+            <div
+                style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 3rem; margin-top: 3rem;">
+                <div class="waterfall-item"
+                    style="text-align: center; padding: 2rem; background: rgba(255,255,255,0.1); border-radius: 20px; backdrop-filter: blur(10px);">
+                    <div
+                        style="font-size: 4rem; font-weight: 700; margin-bottom: 1rem; background: linear-gradient(135deg, var(--dot-yellow), var(--dot-orange)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">
+                        <span class="counter-number" data-target="6">0</span>+
+                    </div>
+                    <div style="font-size: 1.25rem; font-weight: 600; margin-bottom: 0.5rem;">Years of Experience</div>
+                    <p style="font-size: 0.95rem; color: rgba(255,255,255,0.8); margin: 0;">Expert surgical care since
+                        establishment</p>
+                </div>
+
+                <div class="waterfall-item"
+                    style="text-align: center; padding: 2rem; background: rgba(255,255,255,0.1); border-radius: 20px; backdrop-filter: blur(10px);">
+                    <div
+                        style="font-size: 4rem; font-weight: 700; margin-bottom: 1rem; background: linear-gradient(135deg, var(--primary-magenta), var(--primary-pink)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">
+                        <span class="counter-number" data-target="300">0</span>+
+                    </div>
+                    <div style="font-size: 1.25rem; font-weight: 600; margin-bottom: 0.5rem;">Monthly Consultations
+                    </div>
+                    <p style="font-size: 0.95rem; color: rgba(255,255,255,0.8); margin: 0;">Patients trust us every
+                        month</p>
+                </div>
+
+                <div class="waterfall-item"
+                    style="text-align: center; padding: 2rem; background: rgba(255,255,255,0.1); border-radius: 20px; backdrop-filter: blur(10px);">
+                    <div
+                        style="font-size: 4rem; font-weight: 700; margin-bottom: 1rem; background: linear-gradient(135deg, var(--medical-teal), var(--dot-blue)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">
+                        <span class="counter-number" data-target="30">0</span>+
+                    </div>
+                    <div style="font-size: 1.25rem; font-weight: 600; margin-bottom: 0.5rem;">Surgeries Monthly</div>
+                    <p style="font-size: 0.95rem; color: rgba(255,255,255,0.8); margin: 0;">Successful procedures
+                        performed</p>
+                </div>
+
+                <div class="waterfall-item"
+                    style="text-align: center; padding: 2rem; background: rgba(255,255,255,0.1); border-radius: 20px; backdrop-filter: blur(10px);">
+                    <div
+                        style="font-size: 4rem; font-weight: 700; margin-bottom: 1rem; background: linear-gradient(135deg, var(--dot-green), var(--success)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">
+                        <span class="counter-number" data-target="99">0</span>%
+                    </div>
+                    <div style="font-size: 1.25rem; font-weight: 600; margin-bottom: 0.5rem;">Success Rate</div>
+                    <p style="font-size: 0.95rem; color: rgba(255,255,255,0.8); margin: 0;">Patient satisfaction &
+                        recovery</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About / Why Choose Us -->
+    <section class="section" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content">
+                    <div class="section-header" style="text-align: left;">
+                        <span class="section-label">Why Choose Cure Laser Clinic</span>
+                        <h2 class="section-title">Excellence in Laser Surgery</h2>
+                    </div>
+                    <p>
+                        We deliver world-class care through advanced laser technology and surgical expertise.
+                        Our state-of-the-art facilities, combined with proven treatment protocols, ensure
+                        optimal outcomes for every patient. With 24/7 support and comprehensive follow-up
+                        care, we're committed to your complete recovery journey.
+                    </p>
+                    <a href="#contact" class="btn btn-primary">Schedule Consultation</a>
+                </div>
+
+                <div class="features-list">
+                    <div class="feature-item waterfall-item">
+                        <div class="feature-icon">👨‍⚕️</div>
+                        <div class="feature-text">
+                            <h4>Expert Surgeons</h4>
+                            <p>6+ years of specialized experience in laser proctology and varicose vein treatment</p>
+                        </div>
+                    </div>
+                    <div class="feature-item waterfall-item">
+                        <div class="feature-icon">🔬</div>
+                        <div class="feature-text">
+                            <h4>Modern Technology</h4>
+                            <p>EVLA, RFA, Venaseal, and advanced laser equipment for superior results</p>
+                        </div>
+                    </div>
+                    <div class="feature-item waterfall-item">
+                        <div class="feature-icon">🏥</div>
+                        <div class="feature-text">
+                            <h4>State-of-Art Facility</h4>
+                            <p>Partnership with established hospitals providing world-class infrastructure</p>
+                        </div>
+                    </div>
+                    <div class="feature-item waterfall-item">
+                        <div class="feature-icon">📞</div>
+                        <div class="feature-text">
+                            <h4>24/7 Support Center</h4>
+                            <p>Dedicated call center for pre and post-operative care and consultation</p>
+                        </div>
+                    </div>
+                    <div class="feature-item waterfall-item">
+                        <div class="feature-icon">✓</div>
+                        <div class="feature-text">
+                            <h4>Proven Track Record</h4>
+                            <p>300-500 consultations and 30-40 successful surgeries performed monthly</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section section-alt" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Our Specialized Services</span>
+                <h2 class="section-title">Comprehensive Laser Solutions</h2>
+                <p class="section-description">
+                    Expert treatment for vascular and anorectal conditions using advanced minimally invasive laser
+                    technologies
+                </p>
+            </div>
+
+            <div class="services-compact">
+                <!-- Laser Proctology -->
+                <div class="service-category-modern waterfall-item">
+                    <div class="service-icon-modern">🔬</div>
+                    <h3>Laser Proctology</h3>
+                    <p class="service-category-desc-modern">
+                        Advanced laser procedures for anorectal conditions with minimal pain and rapid recovery
+                    </p>
+
+                    <div class="service-item-compact">
+                        <h4>Laser Piles Treatment</h4>
+                        <p>Minimally invasive laser hemorrhoidectomy for all grades of piles with same-day discharge</p>
+                        <a href="#" class="video-btn-modern">Understanding Piles & Laser Treatment</a>
+                    </div>
+
+                    <div class="service-item-compact">
+                        <h4>Laser Fissure Treatment</h4>
+                        <p>Pain-free laser therapy for chronic anal fissures with excellent healing outcomes</p>
+                        <a href="#" class="video-btn-modern">Laser Fissure Procedure Explained</a>
+                    </div>
+
+                    <div class="service-item-compact">
+                        <h4>Laser Pilonidal Sinus</h4>
+                        <p>Advanced laser treatment for pilonidal sinus with minimal scarring and recurrence</p>
+                        <a href="#" class="video-btn-modern">Understanding Pilonidal Sinus Treatment</a>
+                    </div>
+
+                    <div class="service-item-compact">
+                        <h4>Laser Fistula Treatment</h4>
+                        <p>Precise laser fistulectomy preserving sphincter function with faster healing</p>
+                        <a href="#" class="video-btn-modern">Laser Fistula Surgery Step-by-Step</a>
+                    </div>
+                </div>
+
+                <!-- Varicose Vein Treatment -->
+                <div class="service-category-modern waterfall-item">
+                    <div class="service-icon-modern">💉</div>
+                    <h3>Varicose Vein Treatment</h3>
+                    <p class="service-category-desc-modern">
+                        Cutting-edge endovascular procedures for varicose veins with superior cosmetic results
+                    </p>
+
+                    <div class="service-item-compact">
+                        <h4>EVLA (Endovenous Laser Ablation)</h4>
+                        <p>Gold standard laser treatment for varicose veins with 98% success rate and minimal downtime
+                        </p>
+                        <a href="#" class="video-btn-modern">Understanding EVLA Procedure</a>
+                    </div>
+
+                    <div class="service-item-compact">
+                        <h4>RFA (Radiofrequency Ablation)</h4>
+                        <p>Advanced radiofrequency technology for painless varicose vein closure</p>
+                        <a href="#" class="video-btn-modern">How RFA Works for Varicose Veins</a>
+                    </div>
+
+                    <div class="service-item-compact">
+                        <h4>Venaseal (Glue Therapy)</h4>
+                        <p>Revolutionary medical adhesive closure system requiring no tumescent anesthesia</p>
+                        <a href="#" class="video-btn-modern">VenaSeal Closure System Explained</a>
+                    </div>
+
+                    <div class="service-item-compact">
+                        <h4>Sclerotherapy</h4>
+                        <p>Injection-based treatment for spider veins and small varicose veins</p>
+                        <a href="#" class="video-btn-modern">Sclerotherapy Process & Results</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Doctors Section -->
+    <section class="section" id="doctors">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Meet Our Experts</span>
+                <h2 class="section-title">Experienced Surgical Team</h2>
+                <p class="section-description">
+                    Our highly qualified surgeons combine years of experience with the latest
+                    medical technology to deliver exceptional patient outcomes.
+                </p>
+            </div>
+
+            <div class="doctors-grid">
+
+                <!-- Dr. Shafeer -->
+                <div class="doctor-card waterfall-item">
+                    <div class="doctor-image">
+                        <img src="assets/dr.shafeer.jpg" alt="Dr. Shafeer" class="doctor-img">
+                    </div>
+                    <div class="doctor-info">
+                        <h3>Dr. Shafeer M</h3>
+                        <p class="doctor-qualifications">MBBS, MS, DNB, FMAS, FIAGES</p>
+                        <p class="doctor-specialty">
+                            Consultant in General, Laparoscopic & Laser Surgery<br>
+                            Expert in Proctology & Varicose Veins Treatment<br>
+                            Trained in EVLA, Venaseal & Advanced Step Laser Procedures
+                        </p>
+                        <div class="doctor-experience">7+ Years Specialized Experience</div>
+                    </div>
+                </div>
+
+                <!-- Dr. Stefan Sebastian-->
+                <div class="doctor-card waterfall-item">
+                    <div class="doctor-image">
+                        <img src="assets/dr.stefan.jpg" alt="Dr. Stefan" class="doctor-img">
+                    </div>
+                    <div class="doctor-info">
+                        <h3>Dr. Stefan Sebastian</h3>
+                        <p class="doctor-qualifications">MBBS, MS, FMAS</p>
+                        <p class="doctor-specialty">
+                            Specialist in Bariatric, General, Laparoscopic & Laser Surgery<br>
+                            Skilled in Minimally Invasive & Advanced Laser Techniques<br>
+                            Expert in Modern Surgical Technology
+                        </p>
+                        <div class="doctor-experience">5+ years Expert Surgeon</div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section section-alt" id="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Patient Stories</span>
+                <h2 class="section-title">What Our Patients Say</h2>
+                <p class="section-description">
+                    Real experiences from patients who have successfully recovered with our care
+                </p>
+            </div>
+
+            <div class="testimonial-slider waterfall-item">
+                <div class="testimonial-card">
+                    <div class="testimonial-quote">"</div>
+                    <p class="testimonial-text">
+                        I am a nurse. I had severe pain due to varicose veins, and it was very difficult
+                        for me to walk or work. This procedure was done by Dr. Shafeer, and now it has
+                        been one year. I have had no issues related to the treatment. Thank you very much, sir.
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">TT</div>
+                        <div class="testimonial-author-info">
+                            <h4>Tincy Thomas</h4>
+                            <p>Healthcare Professional | Varicose Veins Treatment</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Locations Section -->
+    <section class="section" id="locations">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Our Locations</span>
+                <h2 class="section-title">Find Us Near You</h2>
+                <p class="section-description">
+                    Select your district to see our nearest clinic
+                </p>
+            </div>
+
+            <!-- District Selector -->
+            <div class="district-selector waterfall-item">
+                <select class="district-select" id="districtSelect">
+                    <option value="">📍 Select Your District</option>
+                    <option value="ernakulam">Ernakulam</option>
+                    <option value="alappuzha">Alappuzha</option>
+                    <option value="kottayam">Kottayam</option>
+                    <option value="thrissur">Thrissur</option>
+                    <option value="idukki">Idukki</option>
+                    <option value="pathanamthitta">Pathanamthitta</option>
+                    <option value="kollam">Kollam</option>
+                    <option value="thiruvananthapuram">Thiruvananthapuram</option>
+                    <option value="palakkad">Palakkad</option>
+                    <option value="malappuram">Malappuram</option>
+                    <option value="kozhikode">Kozhikode</option>
+                    <option value="wayanad">Wayanad</option>
+                    <option value="kannur">Kannur</option>
+                    <option value="kasaragod">Kasaragod</option>
+                </select>
+                <span class="selector-icon">▼</span>
+            </div>
+
+            <!-- Location Cards Container -->
+            <div class="location-cards-container" id="locationCards">
+                <!-- Ernakulam - Vathiyayath Hospital -->
+                <div class="location-card-modern" data-district="ernakulam">
+                    <div class="location-header-gradient">
+                        <h3>Vathiyayath Hospital</h3>
+                        <p>Perumbavoor, Ernakulam</p>
+                    </div>
+                    <div class="location-details">
+                        <div class="location-info-item">
+                            <div class="location-icon-modern">📍</div>
+                            <div class="location-info-text">
+                                <strong>Address</strong>
+                                <p>Perumbavoor Puthencruz Road, Perumbavoor, Ernakulam, Cochin</p>
+                            </div>
+                        </div>
+                        <div class="location-info-item">
+                            <div class="location-icon-modern">📞</div>
+                            <div class="location-info-text">
+                                <strong>Phone</strong>
+                                <a href="tel:9567487788">95674 87788</a>
+                            </div>
+                        </div>
+                        <div class="location-info-item">
+                            <div class="location-icon-modern">📱</div>
+                            <div class="location-info-text">
+                                <strong>WhatsApp</strong>
+                                <a href="https://wa.me/919567487788">95674 87788</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="location-actions-modern">
+                        <a href="tel:9567487788" class="btn-call-gradient">Call Now</a>
+                        <a href="#contact" class="btn-appointment-outline">Book Appointment</a>
+                    </div>
+                </div>
+                <!-- Ernakulam - CIMAR The Womens's Hospital -->
+                <div class="location-card-modern" data-district="ernakulam">
+                    <div class="location-header-gradient">
+                        <h3>CIMAR The Women's Hospital</h3>
+                        <p>Kochi</p>
+                    </div>
+                    <div class="location-details">
+                        <div class="location-info-item">
+                            <div class="location-icon-modern">📍</div>
+                            <div class="location-info-text">
+                                <strong>Address</strong>
+                                <p>Tippu Sultan Road,Cheranaloor Thykkavu,Kochi</p>
+                            </div>
+                        </div>
+                        <div class="location-info-item">
+                            <div class="location-icon-modern">📞</div>
+                            <div class="location-info-text">
+                                <strong>Phone</strong>
+                                <a href="tel:9567487788">9567487788</a>
+                            </div>
+                        </div>
+                        <div class="location-info-item">
+                            <div class="location-icon-modern">📱</div>
+                            <div class="location-info-text">
+                                <strong>WhatsApp</strong>
+                                <a href="https://wa.me/919567487788">9567487788</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="location-actions-modern">
+                        <a href="tel:9567487788" class="btn-call-gradient">Call Now</a>
+                        <a href="#contact" class="btn-appointment-outline">Book Appointment</a>
+                    </div>
+                </div>
+
+                <!-- Alappuzha - Cure Health Hub -->
+                <div class="location-card-modern" data-district="alappuzha">
+                    <div class="location-header-gradient">
+                        <h3>Cure Health Hub</h3>
+                        <p>Vellakkinar, Alappuzha</p>
+                    </div>
+                    <div class="location-details">
+                        <div class="location-info-item">
+                            <div class="location-icon-modern">📍</div>
+                            <div class="location-info-text">
+                                <strong>Address</strong>
+                                <p>Vellakkinar Junction, Alappuzha, Kerala</p>
+                            </div>
+                        </div>
+                        <div class="location-info-item">
+                            <div class="location-icon-modern">📞</div>
+                            <div class="location-info-text">
+                                <strong>Phone</strong>
+                                <a href="tel:9567487788">95674 87788</a>
+                            </div>
+                        </div>
+                        <div class="location-info-item">
+                            <div class="location-icon-modern">📞</div>
+                            <div class="location-info-text">
+                                <strong>Alternate</strong>
+                                <a href="tel:8089894430">80898 94430</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="location-actions-modern">
+                        <a href="tel:9567487788" class="btn-call-gradient">Call Now</a>
+                        <a href="#contact" class="btn-appointment-outline">Book Appointment</a>
+                    </div>
+                </div>
+                <!-- Chandramathy Amma Memorial Hospital -->
+                <div class="location-card-modern" data-district="thrissur">
+                    <div class="location-header-gradient">
+                        <h3>Chandramathy Amma Memorial Hospital</h3>
+                        <p>Vatanappally-Kanjany,Thrissur</p>
+                    </div>
+                    <div class="location-details">
+                        <div class="location-info-item">
+                            <div class="location-icon-modern">📍</div>
+                            <div class="location-info-text">
+                                <strong>Address</strong>
+                                <p>Vatanappally - Kanjany - Thrissur Rd, Opp. Little Flower Church, Nedupurha,
+                                    Olarikkara, Thrissur</p>
+                            </div>
+                        </div>
+                        <div class="location-info-item">
+                            <div class="location-icon-modern">📞</div>
+                            <div class="location-info-text">
+                                <strong>Phone</strong>
+                                <a href="tel:0487 236 1340">0487 236 1340</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="location-actions-modern">
+                        <a href="tel:0487 236 1340" class="btn-call-gradient">Call Now</a>
+                        <a href="#contact" class="btn-appointment-outline">Book Appointment</a>
+                    </div>
+                </div>
+
+
+                <!-- Kollam - Cure Healthcare -->
+                <div class="location-card-modern" data-district="kollam">
+                    <div class="location-header-gradient">
+                        <h3>Cure Healthcare</h3>
+                        <p>Pallimukku, Kollam</p>
+                    </div>
+                    <div class="location-details">
+                        <div class="location-info-item">
+                            <div class="location-icon-modern">📍</div>
+                            <div class="location-info-text">
+                                <strong>Address</strong>
+                                <p>Pallimukku, Kollam</p>
+                            </div>
+                        </div>
+                        <div class="location-info-item">
+                            <div class="location-icon-modern">📞</div>
+                            <div class="location-info-text">
+                                <strong>Phone</strong>
+                                <a href="tel:9567487788">95674 87788</a>
+                            </div>
+                        </div>
+                        <div class="location-info-item">
+                            <div class="location-icon-modern">📱</div>
+                            <div class="location-info-text">
+                                <strong>WhatsApp</strong>
+                                <a href="https://wa.me/919567487788">95674 87788</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="location-actions-modern">
+                        <a href="tel:9567487788" class="btn-call-gradient">Call Now</a>
+                        <a href="#contact" class="btn-appointment-outline">Book Appointment</a>
+                    </div>
+                </div>
+
+                <!-- Upcoming: Jishy Hospital - Ernakulam -->
+                <div class="location-card-modern" data-district="ernakulam">
+                    <div class="location-header-gradient"
+                        style="background: linear-gradient(135deg, #607D8B 0%, #455A64 100%);">
+                        <h3>Jishy Hospital</h3>
+                        <p>Mundamveli, Kochi</p>
+                        <span
+                            style="background: rgba(255,255,255,0.2); padding: 4px 10px; border-radius: 20px; font-size: 0.8rem; margin-top: 0.5rem; display: inline-block;">Opening
+                            Soon</span>
+                    </div>
+                    <div class="location-details">
+                        <div class="location-info-item">
+                            <div class="location-icon-modern">📍</div>
+                            <div class="location-info-text">
+                                <strong>Address</strong>
+                                <p>Mundamveli, Kochi</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="location-actions-modern">
+                        <button class="btn-appointment-outline" disabled
+                            style="opacity: 0.6; cursor: not-allowed;">Coming Soon</button>
+                    </div>
+                </div>
+
+                <!-- Upcoming: Thresiammas Eye Hospital - Kasaragod -->
+                <div class="location-card-modern" data-district="kasaragod">
+                    <div class="location-header-gradient"
+                        style="background: linear-gradient(135deg, #607D8B 0%, #455A64 100%);">
+                        <h3>Thresiammas Eye Hospital</h3>
+                        <p>Kanhangad, Kasaragod</p>
+                        <span
+                            style="background: rgba(255,255,255,0.2); padding: 4px 10px; border-radius: 20px; font-size: 0.8rem; margin-top: 0.5rem; display: inline-block;">Opening
+                            Soon</span>
+                    </div>
+                    <div class="location-details">
+                        <div class="location-info-item">
+                            <div class="location-icon-modern">📍</div>
+                            <div class="location-info-text">
+                                <strong>Address</strong>
+                                <p>J Mall, Kanhangad</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="location-actions-modern">
+                        <button class="btn-appointment-outline" disabled
+                            style="opacity: 0.6; cursor: not-allowed;">Coming Soon</button>
+                    </div>
+                </div>
+
+            </div>
+
+            <div style="text-align: center; margin-top: 3rem;">
+                <p style="font-size: 1.125rem; color: var(--navy); font-weight: 600;">
+                    🚀 More locations coming soon across Kerala
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section-alt" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Get In Touch</span>
+                <h2 class="section-title">Schedule Your Consultation</h2>
+                <p class="section-description">
+                    Our 24/7 support center is ready to assist you with appointments and inquiries
+                </p>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info waterfall-item">
+                    <h3>Contact Information</h3>
+                    <p>Reach out to us through any of the following channels. Our dedicated team is available 24/7 to
+                        assist you.</p>
+
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <div class="contact-method-icon">📞</div>
+                            <div class="contact-method-text">
+                                <strong>24/7 Call Center</strong>
+                                <a href="tel:9567487788">95674 87788</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-method">
+                            <div class="contact-method-icon">📱</div>
+                            <div class="contact-method-text">
+                                <strong>WhatsApp</strong>
+                                <a href="https://wa.me/919567487788">95674 87788</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-method">
+                            <div class="contact-method-icon">✉️</div>
+                            <div class="contact-method-text">
+                                <strong>Email</strong>
+                                <a href="mailto:info@curelaserclinic.com">info@curelaserclinic.com</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-method">
+                            <div class="contact-method-icon">📷</div>
+                            <div class="contact-method-text">
+                                <strong>Instagram</strong>
+                                <a href="https://instagram.com/cure_laser_clinic_">@cure_laser_clinic_</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form waterfall-item">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="service">Interested Service</label>
+                            <select id="service" name="service">
+                                <option value="">Select a service</option>
+                                <option value="laser-piles">Laser Piles Treatment</option>
+                                <option value="laser-fissure">Laser Fissure Treatment</option>
+                                <option value="laser-pilonidal">Laser Pilonidal Sinus</option>
+                                <option value="laser-fistula">Laser Fistula Treatment</option>
+                                <option value="evla">EVLA - Varicose Veins</option>
+                                <option value="rfa">RFA - Varicose Veins</option>
+                                <option value="venaseal">Venaseal - Glue Therapy</option>
+                                <option value="sclerotherapy">Sclerotherapy</option>
+                                <option value="consultation">General Consultation</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="4"></textarea>
+                        </div>
+
+                        <button type="submit" class="form-submit">Schedule Consultation</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <div class="logo-container" style="margin-bottom: 1rem;">
+                        <img src="assets/cure_laser_clinic_transparent.png" alt="Cure Laser Clinic Logo"
+                            class="logo-image"
+                            style="height: 50px; width: auto; filter: brightness(0) invert(1); object-fit: contain;">
+                    </div>
+                    <p>
+                        Advanced laser treatment for varicose veins and anorectal conditions.
+                        Expert care with minimal pain and quick recovery.
+                    </p>
+                    <div class="social-links">
+                        <a href="https://instagram.com/cure_laser_clinic_" class="social-link">📷</a>
+                        <a href="https://wa.me/919567487788" class="social-link">📱</a>
+                        <a href="tel:9567487788" class="social-link">📞</a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#doctors">Our Doctors</a></li>
+                        <li><a href="#testimonials">Testimonials</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="#services">Laser Proctology</a></li>
+                        <li><a href="#services">Varicose Vein Treatment</a></li>
+                        <li><a href="#services">EVLA</a></li>
+                        <li><a href="#services">Venaseal</a></li>
+                        <li><a href="#contact">Book Consultation</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <ul class="footer-links">
+                        <li><a href="tel:9567487788">📞 95674 87788</a></li>
+                        <li><a href="tel:8089894430">📞 80898 94430</a></li>
+                        <li><a href="mailto:info@curelaserclinic.com">✉️ Email Us</a></li>
+                        <li><a href="#locations">Our Locations</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 Cure Laser Clinic. All rights reserved. | Designed with care for your health.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Page Loader
+        window.addEventListener('load', function () {
+            setTimeout(function () {
+                document.getElementById('pageLoader').classList.add('hidden');
+            }, 1000);
+        });
+
+        // Sticky Navigation
+        const nav = document.getElementById('nav');
+        window.addEventListener('scroll', function () {
+            if (window.scrollY > 100) {
+                nav.classList.add('scrolled');
+            } else {
+                nav.classList.remove('scrolled');
+            }
+        });
+
+        // Waterfall Animation
+        const waterfallItems = document.querySelectorAll('.waterfall-item');
+
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const waterfallObserver = new IntersectionObserver(function (entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        waterfallItems.forEach(item => {
+            waterfallObserver.observe(item);
+        });
+
+        // Smooth Scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Mobile Menu Toggle
+        const mobileMenuToggle = document.getElementById('mobileMenuToggle');
+        const navLinks = document.querySelector('.nav-links');
+
+        mobileMenuToggle.addEventListener('click', function () {
+            navLinks.style.display = navLinks.style.display === 'flex' ? 'none' : 'flex';
+            navLinks.style.flexDirection = 'column';
+            navLinks.style.position = 'absolute';
+            navLinks.style.top = '100%';
+            navLinks.style.left = '0';
+            navLinks.style.right = '0';
+            navLinks.style.background = 'white';
+            navLinks.style.padding = '2rem';
+            navLinks.style.boxShadow = 'var(--shadow-md)';
+        });
+
+        // District Selector Functionality
+        const districtSelect = document.getElementById('districtSelect');
+        const locationCards = document.querySelectorAll('.location-card-modern');
+
+        if (districtSelect) {
+            // ensure all cards hidden on load
+            locationCards.forEach(card => {
+                card.classList.remove('active');
+                card.style.display = 'none';
+            });
+
+            districtSelect.addEventListener('change', function () {
+                const selectedDistrict = this.value;
+
+                // Hide all cards immediately
+                locationCards.forEach(card => {
+                    card.classList.remove('active');
+                    card.style.display = 'none';
+                });
+
+                // If a district is chosen, show ALL cards for that district
+                if (selectedDistrict) {
+                    const selectedCards = document.querySelectorAll(`[data-district="${selectedDistrict}"]`);
+                    if (selectedCards.length > 0) {
+                        selectedCards.forEach((card, index) => {
+                            card.style.display = 'block';
+                            // Add slight delay for each card to animate in sequence
+                            setTimeout(() => {
+                                requestAnimationFrame(() => card.classList.add('active'));
+                            }, index * 100);
+                        });
+                        // Scroll to first card
+                        selectedCards[0].scrollIntoView({ behavior: 'smooth', block: 'center' });
+                    }
+                }
+            });
+
+        }
+
+        // Contact Form Handling
+        document.getElementById('contactForm').addEventListener('submit', function (e) {
+            e.preventDefault();
+
+            // Get form data
+            const formData = new FormData(this);
+            const data = Object.fromEntries(formData);
+
+            // You can integrate with Web3Forms, Formspree, or EmailJS here
+            // For now, we'll show a success message
+
+            alert('Thank you for your inquiry! Our team will contact you within 24 hours.');
+            this.reset();
+        });
+
+        // Statistics Counter Animation (Main Section Only)
+        function animateCounter(element, target, suffix = '+', duration = 2500) {
+            let start = 0;
+            const increment = target / (duration / 16);
+
+            const updateCounter = () => {
+                start += increment;
+                if (start < target) {
+                    element.textContent = Math.floor(start);
+                    requestAnimationFrame(updateCounter);
+                } else {
+                    element.textContent = target;
+                }
+            };
+
+            updateCounter();
+        }
+
+        // Trigger counter animation for main statistics section
+        const counterNumbers = document.querySelectorAll('.counter-number');
+        const counterObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting && !entry.target.classList.contains('animated')) {
+                    const target = parseInt(entry.target.getAttribute('data-target'));
+                    const parent = entry.target.parentElement;
+                    const isPercentage = parent.textContent.includes('%');
+                    const suffix = isPercentage ? '%' : '+';
+
+                    entry.target.textContent = '0';
+                    animateCounter(entry.target, target, suffix);
+                    entry.target.classList.add('animated');
+                    counterObserver.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.5 });
+
+        counterNumbers.forEach(counter => counterObserver.observe(counter));
+    </script>
+</body>
+
+</html>
